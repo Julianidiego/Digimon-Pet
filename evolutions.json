@@ -1,0 +1,872 @@
+{
+  "agumon-dm1": {
+    "name": "Línea Agumon / Greymon",
+    "device": "Digital Monster Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Botamon",
+        "file": "01_DM_V1/001_DM_V1.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Koromon",
+        "file": "01_DM_V1/002_DM_V1.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Agumon",
+        "file": "01_DM_V1/003_DM_V1.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Greymon",
+        "file": "01_DM_V1/005_DM_V1.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "MetalGreymon (Virus)",
+        "file": "01_DM_V1/012_DM_V1.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "BlitzGreymon / WarGreymon",
+        "file": "46_15th/004_15th.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "betamon-dm1": {
+    "name": "Línea Betamon / Seadramon",
+    "device": "Digital Monster Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Botamon",
+        "file": "01_DM_V1/001_DM_V1.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Koromon",
+        "file": "01_DM_V1/002_DM_V1.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Betamon",
+        "file": "01_DM_V1/004_DM_V1.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Seadramon",
+        "file": "01_DM_V1/008_DM_V1.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Mamemon",
+        "file": "01_DM_V1/013_DM_V1.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "MetalSeadramon",
+        "file": "06_DMP_1/023_DMP_1.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "devimon-dm1": {
+    "name": "Línea Devimon / Monzaemon",
+    "device": "Digital Monster Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Botamon",
+        "file": "01_DM_V1/001_DM_V1.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Koromon",
+        "file": "01_DM_V1/002_DM_V1.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Agumon",
+        "file": "01_DM_V1/003_DM_V1.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Devimon",
+        "file": "01_DM_V1/010_DM_V1.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Monzaemon",
+        "file": "01_DM_V1/014_DM_V1.svg",
+        "min_commits": 100
+      }
+    ]
+  },
+  "gabumon-dm2": {
+    "name": "Línea Gabumon / Garurumon",
+    "device": "Digital Monster Ver.2",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Punimon",
+        "file": "02_DM_V2/001_DM_V2.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tsunomon",
+        "file": "02_DM_V2/002_DM_V2.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Gabumon",
+        "file": "02_DM_V2/003_DM_V2.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Garurumon",
+        "file": "02_DM_V2/010_DM_V2.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "SkullGreymon",
+        "file": "02_DM_V2/011_DM_V2.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "MetalGarurumon",
+        "file": "46_15th/005_15th.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "angemon-dm2": {
+    "name": "Línea Elecmon / Angemon",
+    "device": "Digital Monster Ver.2",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Punimon",
+        "file": "02_DM_V2/001_DM_V2.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tsunomon",
+        "file": "02_DM_V2/002_DM_V2.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Elecmon",
+        "file": "02_DM_V2/004_DM_V2.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Angemon",
+        "file": "02_DM_V2/005_DM_V2.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "MetalMamemon",
+        "file": "02_DM_V2/013_DM_V2.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Seraphimon",
+        "file": "07_DMP_2/018_DMP_2.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "patamon-dm3": {
+    "name": "Línea Patamon / Unimon / Andromon",
+    "device": "Digital Monster Ver.3",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Poyomon",
+        "file": "03_DM_V3/001_DM_V3.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tokomon",
+        "file": "03_DM_V3/002_DM_V3.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Patamon",
+        "file": "03_DM_V3/003_DM_V3.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Unimon",
+        "file": "03_DM_V3/005_DM_V3.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Andromon",
+        "file": "03_DM_V3/014_DM_V3.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "HiAndromon",
+        "file": "10_DMP_5/019_DMP_5.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "kunemon-dm3": {
+    "name": "Línea Kunemon / Ogremon / Etemon",
+    "device": "Digital Monster Ver.3",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Poyomon",
+        "file": "03_DM_V3/001_DM_V3.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tokomon",
+        "file": "03_DM_V3/002_DM_V3.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Kunemon",
+        "file": "03_DM_V3/004_DM_V3.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Ogremon",
+        "file": "03_DM_V3/007_DM_V3.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Etemon",
+        "file": "03_DM_V3/013_DM_V3.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "MetalEtemon",
+        "file": "06_DMP_1/020_DMP_1.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "piyomon-dm4": {
+    "name": "Línea Piyomon / Birdramon / Hououmon",
+    "device": "Digital Monster Ver.4",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Yuramon",
+        "file": "04_DM_V4/001_DM_V4.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tanemon",
+        "file": "04_DM_V4/002_DM_V4.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Piyomon",
+        "file": "04_DM_V4/004_DM_V4.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Birdramon",
+        "file": "04_DM_V4/005_DM_V4.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Megadramon",
+        "file": "04_DM_V4/013_DM_V4.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Hououmon",
+        "file": "09_DMP_4/018_DMP_4.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "palmon-dm4": {
+    "name": "Línea Palmon / Leomon / Rosemon",
+    "device": "Digital Monster Ver.4",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Yuramon",
+        "file": "04_DM_V4/001_DM_V4.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Tanemon",
+        "file": "04_DM_V4/002_DM_V4.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Palmon",
+        "file": "04_DM_V4/003_DM_V4.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Leomon",
+        "file": "04_DM_V4/006_DM_V4.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Piccolomon",
+        "file": "04_DM_V4/014_DM_V4.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Rosemon",
+        "file": "09_DMP_4/023_DMP_4.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "gazimon-dm5": {
+    "name": "Línea Gazimon / DarkTyrannomon / Mugendramon",
+    "device": "Digital Monster Ver.5",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Zurumon",
+        "file": "05_DM_V5/001_DM_V5.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Pagumon",
+        "file": "05_DM_V5/002_DM_V5.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Gazimon",
+        "file": "05_DM_V5/003_DM_V5.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "DarkTyrannomon",
+        "file": "05_DM_V5/005_DM_V5.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "MetalTyrannomon",
+        "file": "05_DM_V5/012_DM_V5.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Mugendramon",
+        "file": "10_DMP_5/018_DMP_5.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "gizamon-dm5": {
+    "name": "Línea Gizamon / Devidramon / ExTyrannomon",
+    "device": "Digital Monster Ver.5",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Zurumon",
+        "file": "05_DM_V5/001_DM_V5.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Pagumon",
+        "file": "05_DM_V5/002_DM_V5.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Gizamon",
+        "file": "05_DM_V5/004_DM_V5.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Devidramon",
+        "file": "05_DM_V5/007_DM_V5.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "ExTyrannomon",
+        "file": "05_DM_V5/014_DM_V5.svg",
+        "min_commits": 100
+      }
+    ]
+  },
+  "tentomon-dmp1": {
+    "name": "Línea Tentomon / Kabuterimon / HerculesKabuterimon",
+    "device": "Pendulum 1.0 Nature Spirits",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Bubbmon",
+        "file": "06_DMP_1/001_DMP_1.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Mochimon",
+        "file": "06_DMP_1/002_DMP_1.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Tentomon",
+        "file": "06_DMP_1/003_DMP_1.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Kabuterimon",
+        "file": "06_DMP_1/008_DMP_1.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "AtlurKabuterimon",
+        "file": "06_DMP_1/013_DMP_1.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "HerculesKabuterimon",
+        "file": "06_DMP_1/019_DMP_1.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "gomamon-dmp2": {
+    "name": "Línea Gomamon / Ikkakumon / Plesiomon",
+    "device": "Pendulum 2.0 Deep Savers",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Pichimon",
+        "file": "07_DMP_2/001_DMP_2.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Pukamon",
+        "file": "07_DMP_2/002_DMP_2.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Gomamon",
+        "file": "07_DMP_2/003_DMP_2.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Ikkakumon",
+        "file": "07_DMP_2/006_DMP_2.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Zudomon",
+        "file": "07_DMP_2/012_DMP_2.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Plesiomon",
+        "file": "07_DMP_2/020_DMP_2.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "pico-devimon-dmp3": {
+    "name": "Línea PicoDevimon / Wizarmon / Piemon",
+    "device": "Pendulum 3.0 Nightmare Soldiers",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Mokumon",
+        "file": "08_DMP_3/001_DMP_3.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "DemiMeramon",
+        "file": "08_DMP_3/002_DMP_3.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "PicoDevimon",
+        "file": "08_DMP_3/005_DMP_3.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Wizarmon",
+        "file": "08_DMP_3/009_DMP_3.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Vamdemon",
+        "file": "08_DMP_3/017_DMP_3.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Piemon",
+        "file": "08_DMP_3/021_DMP_3.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "tailmon-dmp0": {
+    "name": "Línea Plotmon / Tailmon / Angewomon / Holydramon",
+    "device": "Pendulum Zero Virus Busters",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "YukimiBotamon",
+        "file": "11_DMP_0/001_DMP_0.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Nyaromon",
+        "file": "11_DMP_0/002_DMP_0.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Plotmon",
+        "file": "11_DMP_0/005_DMP_0.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Tailmon",
+        "file": "11_DMP_0/008_DMP_0.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Angewomon",
+        "file": "11_DMP_0/012_DMP_0.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Holydramon / Omegamon",
+        "file": "11_DMP_0/020_DMP_0.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "veemon-d3": {
+    "name": "Línea V-mon / XV-mon / Paildramon / Imperialdramon",
+    "device": "D-3 Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Chibomon",
+        "file": "17_D-3_V/001_D-3_V.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "DemiVeemon",
+        "file": "17_D-3_V/002_D-3_V.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "V-mon",
+        "file": "17_D-3_V/003_D-3_V.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "XV-mon",
+        "file": "17_D-3_V/004_D-3_V.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Paildramon",
+        "file": "17_D-3_V/005_D-3_V.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Imperialdramon FM",
+        "file": "17_D-3_V/006_D-3_V.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "wormmon-d3": {
+    "name": "Línea Wormmon / Stingmon / Dinobeemon / GranKuwagamon",
+    "device": "D-3 Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Leafmon",
+        "file": "17_D-3_V/007_D-3_V.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Minomon",
+        "file": "17_D-3_V/008_D-3_V.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Wormmon",
+        "file": "17_D-3_V/009_D-3_V.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Stingmon",
+        "file": "17_D-3_V/010_D-3_V.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Dinobeemon",
+        "file": "17_D-3_V/011_D-3_V.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "GranKuwagamon",
+        "file": "17_D-3_V/012_D-3_V.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "guilmon-dark": {
+    "name": "Línea Guilmon / Growlmon / MegaloGrowlmon / Dukemon",
+    "device": "D-Ark Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Jyarimon",
+        "file": "21_D-ark/001_D-ark.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Gigimon",
+        "file": "21_D-ark/002_D-ark.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Guilmon",
+        "file": "21_D-ark/003_D-ark.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Growlmon",
+        "file": "21_D-ark/004_D-ark.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "MegaloGrowlmon",
+        "file": "21_D-ark/006_D-ark.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Dukemon",
+        "file": "21_D-ark/008_D-ark.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "terriermon-dark": {
+    "name": "Línea Terriermon / Gargomon / Rapidmon / SaintGargomon",
+    "device": "D-Ark Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Zerimon",
+        "file": "21_D-ark/011_D-ark.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Gummymon",
+        "file": "21_D-ark/012_D-ark.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Terriermon",
+        "file": "21_D-ark/013_D-ark.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Gargomon",
+        "file": "21_D-ark/014_D-ark.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Rapidmon",
+        "file": "21_D-ark/015_D-ark.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "SaintGargomon",
+        "file": "21_D-ark/016_D-ark.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "renamon-dark": {
+    "name": "Línea Renamon / Kyubimon / Taomon / Sakuyamon",
+    "device": "D-Ark Ver.1",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Reremon",
+        "file": "21_D-ark/017_D-ark.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Viximon",
+        "file": "21_D-ark/018_D-ark.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "Renamon",
+        "file": "21_D-ark/019_D-ark.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "Kyubimon",
+        "file": "21_D-ark/020_D-ark.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "Taomon",
+        "file": "21_D-ark/022_D-ark.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Sakuyamon",
+        "file": "21_D-ark/024_D-ark.svg",
+        "min_commits": 220
+      }
+    ]
+  },
+  "dorumon-penx": {
+    "name": "Línea DORUmon / DORUgamon / DORUguremon / Alphamon",
+    "device": "Pendulum X 1.0",
+    "stages": [
+      {
+        "stage": "Bebé I",
+        "digimon": "Dodomon",
+        "file": "32_Pendulum_X_1.0_-_1.5/001_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 0
+      },
+      {
+        "stage": "Bebé II",
+        "digimon": "Dorimon",
+        "file": "32_Pendulum_X_1.0_-_1.5/002_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 5
+      },
+      {
+        "stage": "Novato",
+        "digimon": "DORUmon",
+        "file": "32_Pendulum_X_1.0_-_1.5/003_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 15
+      },
+      {
+        "stage": "Campeón",
+        "digimon": "DORUgamon",
+        "file": "32_Pendulum_X_1.0_-_1.5/005_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 40
+      },
+      {
+        "stage": "Ultra",
+        "digimon": "DORUguremon",
+        "file": "32_Pendulum_X_1.0_-_1.5/011_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 100
+      },
+      {
+        "stage": "Mega",
+        "digimon": "Alphamon",
+        "file": "32_Pendulum_X_1.0_-_1.5/018_Pendulum_X_1.0_-_1.5.svg",
+        "min_commits": 220
+      }
+    ]
+  }
+}
